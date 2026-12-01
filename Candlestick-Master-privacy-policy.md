@@ -1,70 +1,53 @@
-**Privacy Policy**
+**Privacy Policy - Patternly (Candlestick Quest)**
 
-This privacy policy applies to the Candlestick Quest app (hereby referred to as "Application") for mobile devices that was created by Aman (hereby referred to as "Service Provider") as an Ad Supported service. This service is intended for use "AS IS".
+This privacy policy applies to the Patternly app, also published as "Candlestick Quest" / "Learn Candlestick Charts Game" (hereby referred to as "Application"), for mobile devices, created by Aman Thapliyal (hereby referred to as "Service Provider") as an ad-supported service. This service is provided "AS IS".
 
-**Information Collection and Use**
+This policy is effective as of 2026-12-01 and replaces the version dated 2026-03-13. The main change: it now covers the **Paper Trading** feature and the live market data it downloads.
 
-The Application collects information when you download and use it. This information may include information such as
+**No account, data kept on your device**
 
-*   Your device's Internet Protocol address (e.g. IP address)
-*   The pages of the Application that you visit, the time and date of your visit, the time spent on those pages
-*   The time spent on the Application
-*   The operating system you use on your mobile device
+The Application works without an account, sign-up or login. Your learning progress (XP, streak, completed patterns and topics), settings, and your Paper Trading account (virtual balance, positions, orders, trade history, favourite coins and chart drawings) are stored only on your device. The Service Provider does not upload them to any server and cannot see them. Uninstalling the Application or clearing its data deletes them.
 
-The Application does not gather precise information about the location of your mobile device.
+**Information collected by third-party services**
 
-The Application does not use Artificial Intelligence (AI) technologies to process your data or provide features.
+*   **Advertising (Google AdMob / Google Mobile Ads SDK).** The Application shows ads. Google may collect your device's advertising ID, IP address (and approximate location derived from it), device and operating-system information, and ad interaction data to serve, measure and limit the frequency of ads. Where required (for example in the EEA, UK and Switzerland) you are asked for consent first. You can reset or delete your advertising ID in your device settings. See [How Google uses information from apps that use its services](https://policies.google.com/technologies/partner-sites) and the [AdMob privacy information](https://support.google.com/admob/answer/6128543).
+*   **Live market data for Paper Trading (Binance public market-data API).** When you open Paper Trading, the Application downloads public cryptocurrency prices and candles directly from Binance's free public market-data servers (api.binance.com, stream.binance.com, data-api.binance.vision and data-stream.binance.vision) over encrypted HTTPS / WSS connections. These requests contain no personal data, no account details and no API keys - only the coin and timeframe being viewed. Like any internet request, they reveal your IP address and basic connection details to that service. See the [Binance Privacy Notice](https://www.binance.com/en/privacy). The Application is not affiliated with or endorsed by Binance.
+*   **Google Play (in-app review).** If you choose to rate the Application, Google Play handles the review under Google's privacy policy.
 
-The Service Provider may use the information you provided to contact you from time to time to provide you with important information, required notices and marketing promotions.
+The Application does not collect precise location, contacts, photos, files, microphone or camera data. It does not use Artificial Intelligence (AI) technologies to process your data.
 
-For a better experience, while using the Application, the Service Provider may require you to provide us with certain personally identifiable information. The information that the Service Provider request will be retained by them and used as described in this privacy policy.
+**Notifications**
 
-**Third Party Access**
+Practice reminders are local notifications scheduled on your device. No notification data is sent to the Service Provider. You can turn them off in the Application's Settings or in your device's notification settings.
 
-Only aggregated, anonymized data is periodically transmitted to external services to aid the Service Provider in improving the Application and their service. The Service Provider may share your information with third parties in the ways that are described in this privacy statement.
+**Paper Trading is a simulator**
 
-Please note that the Application utilizes third-party services that have their own Privacy Policy about handling data. Below are the links to the Privacy Policy of the third-party service providers used by the Application:
+Paper Trading uses virtual money only. The Application never connects to any exchange or brokerage account, never asks for exchange credentials, and never buys, sells or holds any real asset or cryptocurrency.
 
-*   [AdMob](https://support.google.com/admob/answer/6128543?hl=en)
+**Sharing**
 
-The Service Provider may disclose User Provided and Automatically Collected Information:
+The Service Provider does not sell your personal information. Data handled by the third-party services above is subject to their own privacy policies. The Service Provider may disclose information if required by law.
 
-*   as required by law, such as to comply with a subpoena, or similar legal process;
-*   when they believe in good faith that disclosure is necessary to protect their rights, protect your safety or the safety of others, investigate fraud, or respond to a government request;
-*   with their trusted services providers who work on their behalf, do not have an independent use of the information we disclose to them, and have agreed to adhere to the rules set forth in this privacy statement.
+**Opt-out**
 
-**Opt-Out Rights**
+You can stop all collection of information by the Application by uninstalling it. You can limit ad personalisation through your device's ad settings and, where offered, the Application's ad privacy choices.
 
-You can stop all collection of information by the Application easily by uninstalling it. You may use the standard uninstall processes as may be available as part of your mobile device or via the mobile application marketplace or network.
+**Data retention and deletion**
 
-**Data Retention Policy**
-
-The Service Provider will retain User Provided data for as long as you use the Application and for a reasonable time thereafter. If you'd like them to delete User Provided Data that you have provided via the Application, please contact them at amanthapliyal14@gmail.com and they will respond in a reasonable time.
+Because your progress and paper trading data stay on your device, you can delete them at any time by clearing the Application's data or uninstalling it. For any privacy request, contact amanthapliyal14@gmail.com.
 
 **Children**
 
-The Service Provider does not use the Application to knowingly solicit data from or market to children under the age of 13.
-
-The Application does not address anyone under the age of 13\. The Service Provider does not knowingly collect personally identifiable information from children under 13 years of age. In the case the Service Provider discover that a child under 13 has provided personal information, the Service Provider will immediately delete this from their servers. If you are a parent or guardian and you are aware that your child has provided us with personal information, please contact the Service Provider (amanthapliyal14@gmail.com) so that they will be able to take the necessary actions.
+The Application is not directed to children under 13, and the Service Provider does not knowingly collect personal information from children under 13. If you believe a child has provided personal information, contact amanthapliyal14@gmail.com and it will be deleted.
 
 **Security**
 
-The Service Provider is concerned about safeguarding the confidentiality of your information. The Service Provider provides physical, electronic, and procedural safeguards to protect information the Service Provider processes and maintains.
+Network requests made by the Application use encrypted connections (HTTPS / WSS). No method of transmission or storage is 100% secure.
 
 **Changes**
 
-This Privacy Policy may be updated from time to time for any reason. The Service Provider will notify you of any changes to the Privacy Policy by updating this page with the new Privacy Policy. You are advised to consult this Privacy Policy regularly for any changes, as continued use is deemed approval of all changes.
+This Privacy Policy may be updated from time to time. Changes are posted on this page with a new effective date. Continued use of the Application after a change means you accept the updated policy.
 
-This privacy policy is effective as of 2026-03-13
+**Contact**
 
-**Your Consent**
-
-By using the Application, you are consenting to the processing of your information as set forth in this Privacy Policy now and as amended by us.
-
-**Contact Us**
-
-If you have any questions regarding privacy while using the Application, or have questions about the practices, please contact the Service Provider via email at amanthapliyal14@gmail.com.
-
-* * *
-
-This privacy policy page was generated by [App Privacy Policy Generator](https://app-privacy-policy-generator.nisrulz.com/)
+Questions about privacy: amanthapliyal14@gmail.com
